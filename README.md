@@ -1,13 +1,13 @@
-# 톡쟁이 0.6.6 설치·등록 안내
+# 톡쟁이 0.6.7 설치·등록 안내
 
-공식 설치 파일: [톡쟁이 최신 배포판](https://github.com/DongeunPaeng/talkjjang-releases/releases/latest). 아래 Assets에서 `Talkjjang-0.6.6-Setup.exe`를 받으세요. GitHub 로그인은 필요하지 않습니다.
+공식 설치 파일: [톡쟁이 최신 배포판](https://github.com/DongeunPaeng/talkjjang-releases/releases/latest). 아래 Assets에서 `Talkjjang-0.6.7-Setup.exe`를 받으세요. GitHub 로그인은 필요하지 않습니다.
 
 Windows 10(1809 이상) / Windows 11의 64비트 PC에서 사용합니다. 설치 프로그램은 현재 Windows 사용자에게 설치하며 관리자 권한을 요구하지 않습니다. 최신 Microsoft Edge WebView2 Runtime이 필요합니다. 앱이 시작되지 않으면 Microsoft 공식 WebView2 배포 페이지에서 Evergreen Runtime을 설치한 뒤 다시 실행하세요: https://developer.microsoft.com/microsoft-edge/webview2/
 
 ## 설치와 이용권 등록
 
 1. 판매자가 이메일로 보낸 설치 링크에서 설치 파일을 받습니다.
-2. `Talkjjang-0.6.6-Setup.exe`를 실행하고 설치를 마칩니다.
+2. `Talkjjang-0.6.7-Setup.exe`를 실행하고 설치를 마칩니다.
 3. 시작 메뉴 또는 바탕 화면에서 톡쟁이를 실행합니다. 이메일의 시리얼 전체를 붙여넣고 **이 PC에 등록**을 누릅니다. 처음 등록할 때는 인터넷에 연결되어 있어야 합니다.
 4. **QR 연결**에서 본인의 휴대폰 카카오톡으로 승인합니다. 판매자의 계정이나 데이터는 설치 파일에 포함되어 있지 않습니다.
 5. AI 기능을 사용하려면 설정에서 본인의 AI 실행 환경과 모델, 지침, 전송 동의를 지정합니다. 일반 대화·전송은 AI 설정 없이 사용할 수 있습니다.
