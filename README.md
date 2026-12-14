@@ -1,13 +1,13 @@
-# 톡쟁이 0.6.5 설치·등록 안내
+# 톡쟁이 0.6.6 설치·등록 안내
 
-공식 설치 파일: [톡쟁이 최신 배포판](https://github.com/DongeunPaeng/talkjjang-releases/releases/latest). 아래 Assets에서 `Talkjjang-0.6.5-Setup.exe`를 받으세요. GitHub 로그인은 필요하지 않습니다.
+공식 설치 파일: [톡쟁이 최신 배포판](https://github.com/DongeunPaeng/talkjjang-releases/releases/latest). 아래 Assets에서 `Talkjjang-0.6.6-Setup.exe`를 받으세요. GitHub 로그인은 필요하지 않습니다.
 
 Windows 10(1809 이상) / Windows 11의 64비트 PC에서 사용합니다. 설치 프로그램은 현재 Windows 사용자에게 설치하며 관리자 권한을 요구하지 않습니다. 최신 Microsoft Edge WebView2 Runtime이 필요합니다. 앱이 시작되지 않으면 Microsoft 공식 WebView2 배포 페이지에서 Evergreen Runtime을 설치한 뒤 다시 실행하세요: https://developer.microsoft.com/microsoft-edge/webview2/
 
 ## 설치와 이용권 등록
 
 1. 판매자가 이메일로 보낸 설치 링크에서 설치 파일을 받습니다.
-2. `Talkjjang-0.6.5-Setup.exe`를 실행하고 설치를 마칩니다.
+2. `Talkjjang-0.6.6-Setup.exe`를 실행하고 설치를 마칩니다.
 3. 시작 메뉴 또는 바탕 화면에서 톡쟁이를 실행합니다. 이메일의 시리얼 전체를 붙여넣고 **이 PC에 등록**을 누릅니다. 처음 등록할 때는 인터넷에 연결되어 있어야 합니다.
 4. **QR 연결**에서 본인의 휴대폰 카카오톡으로 승인합니다. 판매자의 계정이나 데이터는 설치 파일에 포함되어 있지 않습니다.
 5. AI 기능을 사용하려면 설정에서 본인의 AI 실행 환경과 모델, 지침, 전송 동의를 지정합니다. 일반 대화·전송은 AI 설정 없이 사용할 수 있습니다.
@@ -48,6 +48,8 @@ Windows **설정 → 앱 → 설치된 앱 → 톡쟁이 → 제거**에서 삭�
 ## AI 설정과 개인정보
 
 Codex 모드는 고객 PC에 설치되고 로그인된 Codex를 사용합니다. Windows에 등록된 Codex 데스크톱을 먼저 찾고, 이어서 Windows PATH와 사용자별 Codex 설치 경로를 확인합니다. 설정 화면의 모델 목록·연결 확인으로 준비 상태를 확인할 수 있습니다. API 모드는 고객 본인의 API 키가 필요합니다. 키를 판매자에게 보내지 마세요. AI 서비스 사용료·계정 사용량은 톡쟁이 이용권과 별개입니다.
+
+일반 1:1 대화에서 이전 메시지를 불러오지 못하면 **AI 대화 켜기**에서 **새 메시지부터 AI 켜기**를 선택할 수 있습니다. 이 방에서 켠 시점 이후 새로 받는 메시지에만 자동으로 답장합니다.
 
 선택 사항인 경로 설정은 설치 폴더의 `.env`에서 `KAKAO_BATCH_TRANSPORT`를 지정할 수 있습니다. 일반 설치에는 변경할 필요가 없습니다. 판매용 앱의 기본 데이터 폴더는 위 표와 같으며 개발용 앱의 `%LOCALAPPDATA%\KakaoBatch`와 분리합니다. API 키는 기존 지원 방식인 Windows 환경변수 또는 설치 폴더의 `.env.local`에서만 읽습니다. 설정 파일을 공유하지 마세요.
 
